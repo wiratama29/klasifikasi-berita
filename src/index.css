@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Warna dari rancangan Google Stitch. */
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --color-teks: #131b2e;
+  --color-teks-redup: #414753;
+  --color-garis: #c1c6d5;
+  --color-garis-tegas: #717784;
+  --color-latar-redup: #f2f3ff;
+  --color-utama: #005cae;
+  --color-utama-terang: #1274d7;
+  --color-sekunder: #475f86;
+  --color-galat: #ba1a1a;
+}
